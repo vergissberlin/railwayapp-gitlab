@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/vergissberlin/railwayapp-gitlab/compare/railwayapp-gitlab-v0.3.3...railwayapp-gitlab-v0.3.4) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update gitlab/gitlab-ce docker tag to v19.2.11 ([#35](https://github.com/vergissberlin/railwayapp-gitlab/issues/35)) ([00d37b6](https://github.com/vergissberlin/railwayapp-gitlab/commit/00d37b6b84d74137e90fed376c04689eff23754e))
+
 ## [0.3.3](https://github.com/vergissberlin/railwayapp-gitlab/compare/railwayapp-gitlab-v0.3.2...railwayapp-gitlab-v0.3.3) (2026-10-30)
 
 
